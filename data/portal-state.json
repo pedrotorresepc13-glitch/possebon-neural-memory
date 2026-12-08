@@ -96,7 +96,7 @@
   "sync": {
     "status": "attention",
     "method": "GitHub API scheduled workflow",
-    "last_checked": "2026-12-07T22:50:21.656670+00:00",
+    "last_checked": "2026-12-08T08:11:33.444873+00:00",
     "required_secret": "POSSEBON_PORTAL_SOURCE_TOKEN (read-only access to portal repository)",
     "notice": "Falha na leitura opcional de branches. O cérebro canônico continua em portal-brain.",
     "error": "HTTPError"
